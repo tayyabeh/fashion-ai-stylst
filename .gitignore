@@ -1,0 +1,33 @@
+# ---- Secrets (NEVER commit) ----
+.env
+**/.env
+!**/.env.example
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- Model weights (auto-downloaded / large binaries) ----
+*.pt
+*.task
+*.onnx
+*.pth
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# ---- Logs / OS / IDE ----
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
